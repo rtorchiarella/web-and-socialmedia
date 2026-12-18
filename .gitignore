@@ -1,0 +1,23 @@
+# Data (shared separately, not in the repository)
+data/
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Credentials
+.env
+*credentials*.json
+*.pem
+
+# OS / editors / tools
+.DS_Store
+.vscode/
+.idea/
+.claude/
+CLAUDE.md

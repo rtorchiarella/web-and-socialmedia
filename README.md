@@ -90,3 +90,21 @@ List columns are JSON strings; `wsa.processing.load_posts()` parses them.
 | 1. Data collection and cleaning | Dani |
 | 2. Network analysis | Roberto |
 | 3. Content analysis | Gabriel |
+
+## Running the network analysis notebook (in progress)
+
+`notebooks/network_analysis.ipynb` is a first version of Part 2: data validation, graph construction,
+network structure, degree distribution and centrality (community detection still to do).
+
+1. Install the dependencies (Python 3.10+):
+   ```
+   pip install -r requirements.txt
+   ```
+2. Copy Dani's processed CSVs into `data/processed/` (the `data/` folder is git-ignored and is shared separately).
+   The notebook needs `edges_interactions.csv`, `edges_mentions.csv`, `edges_replies.csv`, `edges_quotes.csv`,
+   `edges_follows.csv`, `users.csv` and `posts_clean.csv`.
+3. Start Jupyter from the repository root and run all cells of `notebooks/network_analysis.ipynb`
+   (about 2 minutes):
+   ```
+   jupyter notebook
+   ```
